@@ -2,23 +2,6 @@ Welcome to the bigdeng wiki!
 
 Comparisons of HBase DR replication options (HB 0.98)
 
-<style type="text/css">
-	table.tableizer-table {
-		font-size: 12px;
-		border: 1px solid #CCC; 
-		font-family: Arial, Helvetica, sans-serif;
-	} 
-	.tableizer-table td {
-		padding: 4px;
-		margin: 3px;
-		border: 1px solid #CCC;
-	}
-	.tableizer-table th {
-		background-color: #104E8B; 
-		color: #FFF;
-		font-weight: bold;
-	}
-</style>
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th>1</th><th>snapshot/ExportSnapshot/restore_snapsot</th><th>export/distcp/import</th><th>copytable</th><th>replication</th><th>dual-write EL loader</th><th>disctcp</th><th>hot-hot loaders</th></tr></thead><tbody>
  <tr><td>incremental</td><td>no</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>no</td><td>yes</td></tr>
